@@ -1,0 +1,13 @@
+region          = "us-east-1"
+cluster_name    = "Ragnar-Cluster"
+app_replicas    = 3
+container_image = "IMAGE_NAME:TAG"
+project_name    = "Steamed-Automation"
+vpc_cidr       = "10.2.0.0/16"
+azs            = ["us-east-1a", "us-east-1b", "us-east-1c"]
+public_subnet_cidrs  = ["10.2.1.0/24", "10.2.2.0/24", "10.2.3.0/24"]
+private_subnet_cidrs = ["10.2.4.0/24", "10.2.5.0/24", "10.2.6.0/24"]
+tags = {
+  Environment = "production"
+  Owner       = "Vijay-Anand"
+}
